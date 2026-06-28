@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImportExportXml version="9.2.23114.170" SolutionPackageVersion="9.2" languagecode="1033" generatedBy="CrmLive" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SolutionManifest>
+    <UniqueName>DCFSColaCalculator</UniqueName>
+    <LocalizedNames>
+      <LocalizedName description="DCFS ColaCalculator" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="Calculates COLA for child benefits." languagecode="1033" />
+    </Descriptions>
+    <Version>1.0.0.0</Version>
+    <Managed>0</Managed>
+    <Publisher>
+      <UniqueName>dcfs</UniqueName>
+      <LocalizedNames>
+        <LocalizedName description="DCFS Publisher" languagecode="1033" />
+      </LocalizedNames>
+      <Descriptions />
+      <EMailAddress />
+      <SupportingWebsiteUrl />
+      <CustomizationPrefix>dcfs</CustomizationPrefix>
+      <CustomizationOptionValuePrefix>10000</CustomizationOptionValuePrefix>
+      <Addresses>
+        <Address>
+          <AddressNumber>1</AddressNumber>
+          <AddressTypeCode>1</AddressTypeCode>
+          <City /><County /><Country /><Fax />
+          <FreightTermsCode xsi:nil="true" />
+          <ImportSequenceNumber>0</ImportSequenceNumber>
+          <Latitude xsi:nil="true" />
+          <Line1 /><Line2 /><Line3 />
+          <Longitude xsi:nil="true" />
+          <Name /><PostalCode /><PostOfficeBox />
+          <PrimaryContactName />
+          <ShippingMethodCode>1</ShippingMethodCode>
+          <StateOrProvince /><Telephone1 /><Telephone2 /><Telephone3 />
+          <TimeZoneCode xsi:nil="true" /><UPSZone />
+          <UTCOffset xsi:nil="true" /><WebSiteUrl />
+        </Address>
+      </Addresses>
+    </Publisher>
+    <RootComponents>
+      <RootComponent type="91" schemaName="DCFS.ColaCalculator" behavior="0" />
+    </RootComponents>
+    <MissingDependencies />
+  </SolutionManifest>
+</ImportExportXml>

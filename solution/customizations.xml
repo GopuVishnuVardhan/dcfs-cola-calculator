@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImportExportXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Entities></Entities>
+  <Roles></Roles>
+  <Workflows></Workflows>
+  <FieldSecurityProfiles></FieldSecurityProfiles>
+  <Templates></Templates>
+  <EntityMaps></EntityMaps>
+  <EntityRelationships></EntityRelationships>
+  <OrganizationSettings></OrganizationSettings>
+  <optionsets></optionsets>
+  <CustomControls></CustomControls>
+  <EntityDataProviders></EntityDataProviders>
+  <PluginAssemblies>
+    <PluginAssembly>
+      <SourceType>0</SourceType>
+      <IsolationMode>2</IsolationMode>
+      <Name>DCFS.ColaCalculator</Name>
+      <Content>{{ASSEMBLY_CONTENT_BASE64}}</Content>
+      <PluginTypes>
+        <PluginType>
+          <TypeName>DCFS.ColaCalculator.ColaCalculatorPlugin</TypeName>
+          <Name>DCFS.ColaCalculator.ColaCalculatorPlugin</Name>
+          <Steps>
+            <Step>
+              <Name>Create of incident</Name>
+              <Mode>0</Mode>
+              <Stage>40</Stage>
+              <PrimaryEntityName>incident</PrimaryEntityName>
+              <MessageName>Create</MessageName>
+              <FilteringAttributes>dcfs_childbirthdate,dcfs_benefittype</FilteringAttributes>
+            </Step>
+          </Steps>
+        </PluginType>
+      </PluginTypes>
+    </PluginAssembly>
+  </PluginAssemblies>
+</ImportExportXml>

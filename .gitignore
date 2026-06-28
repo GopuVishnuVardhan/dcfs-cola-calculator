@@ -1,0 +1,16 @@
+# Build outputs
+bin/
+obj/
+output/
+*.user
+
+# Solution ZIP files (store in Releases)
+dist/
+
+# Visual Studio
+.vs/
+*.suo
+
+# NuGet
+*.nupkg
+packages/

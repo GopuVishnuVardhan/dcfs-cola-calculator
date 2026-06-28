@@ -1,0 +1,1 @@
+# ColaCalculator\n\nCalculates COLA for child benefits.\n\n## Details\nPlugin for Illinois DCFS. Registered on incident.
